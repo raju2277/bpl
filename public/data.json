@@ -1,0 +1,102 @@
+[
+  {
+    "playerName": "Virat Kohli",
+    "playerCountry": "India",
+    "playerType": "Batsman",
+    "rating": 95,
+    "batStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm medium",
+    "price": 1500000,
+    "playerImg": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_320/lsci/db/PICTURES/CMS/316600/316605.png"
+  },
+  {
+    "playerName": "Babar Azam",
+    "playerCountry": "Pakistan",
+    "playerType": "Batsman",
+    "rating": 92,
+    "batStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "price": 1400000,
+    "playerImg": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_320/lsci/db/PICTURES/CMS/316700/316746.png"
+  },
+  {
+    "playerName": "Ben Stokes",
+    "playerCountry": "England",
+    "playerType": "All-Rounder",
+    "rating": 90,
+    "batStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm fast-medium",
+    "price": 1600000,
+    "playerImg": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_320/lsci/db/PICTURES/CMS/317000/317050.png"
+  },
+  {
+    "playerName": "Kane Williamson",
+    "playerCountry": "New Zealand",
+    "playerType": "Batsman",
+    "rating": 91,
+    "batStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "price": 1350000,
+    "playerImg": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_320/lsci/db/PICTURES/CMS/316900/316938.png"
+  },
+  {
+    "playerName": "Steve Smith",
+    "playerCountry": "Australia",
+    "playerType": "Batsman",
+    "rating": 93,
+    "batStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm legbreak",
+    "price": 1450000,
+    "playerImg": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_320/lsci/db/PICTURES/CMS/316800/316816.png"
+  },
+  {
+    "playerName": "Shakib Al Hasan",
+    "playerCountry": "Bangladesh",
+    "playerType": "All-Rounder",
+    "rating": 89,
+    "batStyle": "Left-hand bat",
+    "bowlingStyle": "Left-arm orthodox",
+    "price": 1300000,
+    "playerImg": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_320/lsci/db/PICTURES/CMS/316500/316522.png"
+  },
+  {
+    "playerName": "Jasprit Bumrah",
+    "playerCountry": "India",
+    "playerType": "Bowler",
+    "rating": 94,
+    "batStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm fast",
+    "price": 1550000,
+    "playerImg": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_320/lsci/db/PICTURES/CMS/317200/317289.png"
+  },
+  {
+    "playerName": "Mitchell Starc",
+    "playerCountry": "Australia",
+    "playerType": "Bowler",
+    "rating": 90,
+    "batStyle": "Left-hand bat",
+    "bowlingStyle": "Left-arm fast",
+    "price": 1500000,
+    "playerImg": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_320/lsci/db/PICTURES/CMS/316700/316779.png"
+  },
+  {
+    "playerName": "Jos Buttler",
+    "playerCountry": "England",
+    "playerType": "Wicketkeeper-Batsman",
+    "rating": 88,
+    "batStyle": "Right-hand bat",
+    "bowlingStyle": "None",
+    "price": 1250000,
+    "playerImg": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_320/lsci/db/PICTURES/CMS/317300/317363.png"
+  },
+  {
+    "playerName": "Quinton de Kock",
+    "playerCountry": "South Africa",
+    "playerType": "Wicketkeeper-Batsman",
+    "rating": 87,
+    "batStyle": "Left-hand bat",
+    "bowlingStyle": "None",
+    "price": 1200000,
+    "playerImg": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_320/lsci/db/PICTURES/CMS/316600/316637.png"
+  }
+]
