@@ -1,8 +1,31 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { FaFlag, FaUser } from "react-icons/fa";
 
 
-const card = ({player}) => {
+const card = ({player,setCoins,coins,setSelectedPlayers,selectedPlayers}) => {
+
+    const [isSelected,setIsSelected]=useState(false);
+
+    const handleChoosePlayer=()=>{
+    
+        let newCoins=coins-player.price;
+
+        if(newCoins>=0){
+            setCoins(coins-player.price)
+        }
+        else{
+            alert("Not Enough coins to purchase ths player");
+            return
+        }
+
+        alert(`${player.playerName} is Selected`);
+        setIsSelected(true);
+        setSelectedPlayers([...selectedPlayers, player]);
+        console.log(selectedPlayers)
+        
+    }
+
+    
     return (
         <div>
             <div className="card bg-base-100 w-96 shadow-sm">
@@ -29,7 +52,7 @@ const card = ({player}) => {
     </div>
     <div className="card-actions justify-between">
         <p className='font-semibold'>Price:${player.price}</p>
-      <button className="btn ">Choose Player</button>
+      <button onClick={handleChoosePlayer} className="btn " disabled={isSelected?true:false}>{isSelected=== true?"Selected":"Choose Player"}</button>
     </div>
   </div>
             </div>

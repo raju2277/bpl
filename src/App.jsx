@@ -13,16 +13,17 @@ const fetchPlayer=async()=>{
   return res.json();
 }
 
+
 function App() {
   const playersPromise=fetchPlayer();
-
+  const [coins,setCoins]=useState(5000);
   return (
     <>
-      <Navbar></Navbar>
+      <Navbar coins={coins}></Navbar>
       <Banner></Banner>
       <Suspense fallback={<span className="loading loading-dots loading-xl"></span>
 }>
-          <Players playersPromise={playersPromise}></Players>
+          <Players playersPromise={playersPromise} setCoins={setCoins} coins={coins}></Players>
       </Suspense>
     </>
   )

@@ -6,7 +6,7 @@
     "rating": 95,
     "batStyle": "Right-hand bat",
     "bowlingStyle": "Right-arm medium",
-    "price": 1500000,
+    "price": 1500,
     "playerImg": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_320/lsci/db/PICTURES/CMS/316600/316605.png"
   },
   {
@@ -16,7 +16,7 @@
     "rating": 92,
     "batStyle": "Right-hand bat",
     "bowlingStyle": "Right-arm offbreak",
-    "price": 1400000,
+    "price": 1400,
     "playerImg": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_320/lsci/db/PICTURES/CMS/316700/316746.png"
   },
   {
@@ -26,7 +26,7 @@
     "rating": 90,
     "batStyle": "Left-hand bat",
     "bowlingStyle": "Right-arm fast-medium",
-    "price": 1600000,
+    "price": 16000,
     "playerImg": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_320/lsci/db/PICTURES/CMS/317000/317050.png"
   },
   {
@@ -36,7 +36,7 @@
     "rating": 91,
     "batStyle": "Right-hand bat",
     "bowlingStyle": "Right-arm offbreak",
-    "price": 1350000,
+    "price": 1350,
     "playerImg": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_320/lsci/db/PICTURES/CMS/316900/316938.png"
   },
   {
@@ -46,7 +46,7 @@
     "rating": 93,
     "batStyle": "Right-hand bat",
     "bowlingStyle": "Right-arm legbreak",
-    "price": 1450000,
+    "price": 1450,
     "playerImg": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_320/lsci/db/PICTURES/CMS/316800/316816.png"
   },
   {
@@ -56,7 +56,7 @@
     "rating": 89,
     "batStyle": "Left-hand bat",
     "bowlingStyle": "Left-arm orthodox",
-    "price": 1300000,
+    "price": 1300,
     "playerImg": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_320/lsci/db/PICTURES/CMS/316500/316522.png"
   },
   {
@@ -66,7 +66,7 @@
     "rating": 94,
     "batStyle": "Right-hand bat",
     "bowlingStyle": "Right-arm fast",
-    "price": 1550000,
+    "price": 1550,
     "playerImg": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_320/lsci/db/PICTURES/CMS/317200/317289.png"
   },
   {
@@ -76,7 +76,7 @@
     "rating": 90,
     "batStyle": "Left-hand bat",
     "bowlingStyle": "Left-arm fast",
-    "price": 1500000,
+    "price": 1500,
     "playerImg": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_320/lsci/db/PICTURES/CMS/316700/316779.png"
   },
   {
@@ -86,7 +86,7 @@
     "rating": 88,
     "batStyle": "Right-hand bat",
     "bowlingStyle": "None",
-    "price": 1250000,
+    "price": 1000,
     "playerImg": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_320/lsci/db/PICTURES/CMS/317300/317363.png"
   },
   {
@@ -96,7 +96,7 @@
     "rating": 87,
     "batStyle": "Left-hand bat",
     "bowlingStyle": "None",
-    "price": 1200000,
+    "price": 1200,
     "playerImg": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_320/lsci/db/PICTURES/CMS/316600/316637.png"
   }
 ]
